@@ -1,0 +1,3 @@
+# Ablation: Nawa-8M with aspirate-merged grapheme tokens (consonant + ھ as one unit).
+base: ../nawa_8m.yaml
+data: {tokenizer: aspirate}

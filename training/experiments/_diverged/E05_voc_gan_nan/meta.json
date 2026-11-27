@@ -1,0 +1,13 @@
+{
+ "exp": "E05_voc_gan",
+ "stage": "gan",
+ "init": "experiments/E04_voc_spectral/last.pt",
+ "seed": 1234,
+ "git_commit": "411dab5",
+ "manifest_version": "dce38069d8f2",
+ "generator_params": 2099010,
+ "critic_params": 3006512,
+ "device": "NVIDIA GeForce RTX 4060",
+ "torch": "2.13.0+cu130",
+ "overrides": []
+}

@@ -1,0 +1,273 @@
+{
+ "host": "mahwiz",
+ "experiments": [
+  {
+   "id": "E00",
+   "description": "OmniVoice teacher recordings (reference)",
+   "config": null,
+   "status": "complete",
+   "evaluations": [
+    "evaluation/results/E00_teacher/summary.json"
+   ]
+  },
+  {
+   "id": "E01",
+   "description": "Nawa-4M acoustic model (+ shared vocoder)",
+   "config": "configs/nawa_4m.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E01_nawa_4m",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA RTX 4000 Ada Generation",
+   "torch": "2.11.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 1898197,
+   "checkpoint": "experiments/E01_nawa_4m/best.pt",
+   "best_val_mel": 0.4556,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "align": 1.49003,
+    "bin": 0.46758,
+    "dur": 0.07563,
+    "pitch": 0.30021,
+    "energy": 0.04499,
+    "mel": 0.4556,
+    "wall": 7635.7
+   },
+   "evaluations": [
+    "evaluation/results/E01_nawa_4m/summary.json"
+   ]
+  },
+  {
+   "id": "E02",
+   "description": "Nawa-8M acoustic model (+ shared vocoder)",
+   "config": "configs/nawa_8m.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E02_nawa_8m",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA GeForce RTX 4060",
+   "torch": "2.13.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 5873749,
+   "checkpoint": "experiments/E02_nawa_8m/best.pt",
+   "best_val_mel": 0.40977,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "align": 1.36765,
+    "bin": 0.3831,
+    "dur": 0.06222,
+    "pitch": 0.30163,
+    "energy": 0.04102,
+    "mel": 0.40977,
+    "wall": 6292.5
+   },
+   "evaluations": [
+    "evaluation/results/E02_nawa_8m/summary.json"
+   ]
+  },
+  {
+   "id": "E03",
+   "description": "Nawa-12M acoustic model (+ shared vocoder)",
+   "config": "configs/nawa_12m.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E03_nawa_12m",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA GeForce RTX 4060",
+   "torch": "2.13.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 10013461,
+   "checkpoint": "experiments/E03_nawa_12m/best.pt",
+   "best_val_mel": 0.40127,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "align": 1.3099,
+    "bin": 0.34139,
+    "dur": 0.06537,
+    "pitch": 0.29706,
+    "energy": 0.04141,
+    "mel": 0.40127,
+    "wall": 6675.1
+   },
+   "evaluations": [
+    "evaluation/results/E03_nawa_12m/summary.json"
+   ]
+  },
+  {
+   "id": "E04",
+   "description": "Vocoder, spectral losses only",
+   "config": "configs/base.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E04_voc_spectral",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA GeForce RTX 4060",
+   "torch": "2.13.0+cu130",
+   "steps_done": 40000,
+   "steps_target": 40000,
+   "params_inference": 2099010,
+   "checkpoint": "experiments/E04_voc_spectral/last.pt",
+   "best_val_mel": null,
+   "last_val": {
+    "step": 40000,
+    "split": "val",
+    "val_mel": 0.20613,
+    "val_stft": 0.86681,
+    "wall": 1599.7
+   }
+  },
+  {
+   "id": "E05",
+   "description": "Vocoder, spectral + adversarial (init from E04)",
+   "config": "configs/base.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E05_voc_gan",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA GeForce RTX 4060",
+   "torch": "2.13.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 2099010,
+   "checkpoint": "experiments/E05_voc_gan/last.pt",
+   "best_val_mel": null,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "val_mel": 0.27488,
+    "val_stft": 1.06397,
+    "wall": 5460.9
+   }
+  },
+  {
+   "id": "E06",
+   "description": "Nawa-8M without pitch/energy conditioning",
+   "config": "configs/experiments/E06_no_variance.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E06_no_variance",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA RTX 4000 Ada Generation",
+   "torch": "2.11.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 5427155,
+   "checkpoint": "experiments/E06_no_variance/best.pt",
+   "best_val_mel": 0.53963,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "align": 1.35136,
+    "bin": 0.36708,
+    "dur": 0.06393,
+    "mel": 0.54159,
+    "wall": 7233.3
+   },
+   "evaluations": [
+    "evaluation/results/E06_no_variance/summary.json"
+   ]
+  },
+  {
+   "id": "E07",
+   "description": "Nawa-8M without speaker embeddings",
+   "config": "configs/experiments/E07_no_speaker.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E07_no_speaker",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA RTX 4000 Ada Generation",
+   "torch": "2.11.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 5873365,
+   "checkpoint": "experiments/E07_no_speaker/best.pt",
+   "best_val_mel": 0.41021,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "align": 1.36752,
+    "bin": 0.38527,
+    "dur": 0.08005,
+    "pitch": 0.34413,
+    "energy": 0.05642,
+    "mel": 0.41021,
+    "wall": 7559.0
+   },
+   "evaluations": [
+    "evaluation/results/E07_no_speaker/summary.json"
+   ]
+  },
+  {
+   "id": "E08",
+   "description": "Nawa-8M with aspirate-merged tokens",
+   "config": "configs/experiments/E08_aspirate_tokens.yaml",
+   "status": "complete",
+   "exp_dir": "experiments/E08_aspirate_tokens",
+   "seed": 1234,
+   "git_commit": "c1e85b9",
+   "dataset": "mahwizzzz/sig",
+   "manifest_version": "dce38069d8f2",
+   "device": "NVIDIA RTX 4000 Ada Generation",
+   "torch": "2.11.0+cu130",
+   "steps_done": 30000,
+   "steps_target": 30000,
+   "params_inference": 5876437,
+   "checkpoint": "experiments/E08_aspirate_tokens/best.pt",
+   "best_val_mel": 0.41038,
+   "last_val": {
+    "step": 30000,
+    "split": "val",
+    "align": 1.35016,
+    "bin": 0.38928,
+    "dur": 0.06714,
+    "pitch": 0.29378,
+    "energy": 0.0413,
+    "mel": 0.41038,
+    "wall": 7702.8
+   },
+   "evaluations": [
+    "evaluation/results/E08_aspirate_tokens/summary.json"
+   ]
+  },
+  {
+   "id": "E09",
+   "description": "Final selected model, ONNX FP32",
+   "config": null,
+   "status": "complete",
+   "evaluations": [
+    "evaluation/results/E09_onnx_fp16/summary.json",
+    "evaluation/results/E09_onnx_fp32/summary.json"
+   ]
+  },
+  {
+   "id": "E10",
+   "description": "Final selected model, ONNX INT8",
+   "config": null,
+   "status": "complete",
+   "evaluations": [
+    "evaluation/results/E10_onnx_int8/summary.json"
+   ]
+  }
+ ]
+}

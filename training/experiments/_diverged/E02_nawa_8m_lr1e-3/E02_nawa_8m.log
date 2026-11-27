@@ -1,0 +1,195 @@
+Fetching 38 files:   0%|          | 0/38 [00:00<?, ?it/s]Fetching 38 files: 100%|██████████| 38/38 [00:00<00:00, 5012.85it/s]
+inference params 5,873,749  groups {'embed': 10368, 'speaker': 384, 'encoder': 2219329, 'duration': 222529, 'pitch': 222529, 'energy': 222529, 'pitch_embed': 768, 'energy_embed': 768, 'decoder': 2959105, 'proj': 15440, 'aligner': 310288}
+/home/mahwiz/ai-workspace/mahwiz/nawa-tts/src/nawa/training/train_acoustic.py:120: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  **{k: float(v) for k, v in parts.items() if v.dim() == 0},
+step 100 loss 8.591 mel 3.690 dur 0.177 align 3.669
+step 200 loss 8.195 mel 2.413 dur 0.875 align 4.046
+step 300 loss 6.993 mel 1.651 dur 0.826 align 3.729
+step 400 loss 6.655 mel 1.318 dur 0.680 align 3.811
+step 500 loss 6.176 mel 1.071 dur 0.639 align 3.588
+step 600 loss 6.359 mel 1.020 dur 0.801 align 3.723
+step 700 loss 5.018 mel 0.933 dur 0.634 align 2.774
+step 800 loss 5.760 mel 0.919 dur 0.740 align 3.417
+step 900 loss 6.113 mel 0.918 dur 0.727 align 3.780
+step 1000 loss 4.746 mel 0.870 dur 0.668 align 2.578
+step 1100 loss 3.801 mel 0.792 dur 0.561 align 1.812
+step 1200 loss 4.555 mel 0.798 dur 0.555 align 2.631
+step 1300 loss 5.229 mel 0.834 dur 0.555 align 3.206
+step 1400 loss 5.446 mel 0.758 dur 0.586 align 3.520
+step 1500 loss 5.381 mel 0.803 dur 0.509 align 3.495
+step 1600 loss 4.067 mel 0.730 dur 0.466 align 2.422
+step 1700 loss 5.009 mel 0.730 dur 0.409 align 3.364
+step 1800 loss 4.599 mel 0.730 dur 0.426 align 2.888
+step 1900 loss 3.578 mel 0.699 dur 0.350 align 2.075
+step 2000 loss 4.075 mel 0.668 dur 0.315 align 2.617
+[val] step 2000 {"align": 2.3892, "bin": 1.3926, "dur": 0.3096, "pitch": 0.3935, "energy": 0.1198, "mel": 0.6564}
+step 2100 loss 4.742 mel 0.680 dur 0.341 align 3.111
+step 2200 loss 3.955 mel 0.640 dur 0.251 align 2.625
+step 2300 loss 4.205 mel 0.681 dur 0.281 align 2.771
+step 2400 loss 4.528 mel 0.616 dur 0.263 align 2.924
+Fetching 38 files:   0%|          | 0/38 [00:00<?, ?it/s]Fetching 38 files: 100%|██████████| 38/38 [00:00<00:00, 5302.18it/s]
+inference params 5,873,749  groups {'embed': 10368, 'speaker': 384, 'encoder': 2219329, 'duration': 222529, 'pitch': 222529, 'energy': 222529, 'pitch_embed': 768, 'energy_embed': 768, 'decoder': 2959105, 'proj': 15440, 'aligner': 310288}
+resumed from /home/mahwiz/ai-workspace/mahwiz/nawa-tts/experiments/E02_nawa_8m/last.pt at step 2000
+/home/mahwiz/ai-workspace/mahwiz/nawa-tts/src/nawa/training/train_acoustic.py:120: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  **{k: float(v) for k, v in parts.items() if v.dim() == 0},
+step 2100 loss 4.176 mel 0.648 dur 0.307 align 2.747
+step 2200 loss 3.834 mel 0.644 dur 0.288 align 2.389
+step 2300 loss 4.028 mel 0.631 dur 0.291 align 2.599
+step 2400 loss 4.266 mel 0.641 dur 0.292 align 2.874
+step 2500 loss 3.599 mel 0.633 dur 0.258 align 2.227
+step 2600 loss 2.931 mel 0.645 dur 0.239 align 1.586
+step 2700 loss 3.876 mel 0.602 dur 0.237 align 2.517
+step 2800 loss 3.070 mel 0.613 dur 0.207 align 1.862
+step 2900 loss 3.397 mel 0.584 dur 0.198 align 2.167
+step 3000 loss 3.003 mel 0.600 dur 0.203 align 1.762
+step 3100 loss 3.496 mel 0.575 dur 0.175 align 2.334
+step 3200 loss 3.311 mel 0.580 dur 0.176 align 2.171
+step 3300 loss 3.374 mel 0.590 dur 0.170 align 2.179
+step 3400 loss 3.231 mel 0.567 dur 0.160 align 2.051
+step 3500 loss 3.089 mel 0.579 dur 0.175 align 1.920
+step 3600 loss 3.498 mel 0.565 dur 0.163 align 2.393
+step 3700 loss 3.554 mel 0.579 dur 0.212 align 2.316
+step 3800 loss 2.426 mel 0.562 dur 0.167 align 1.301
+step 3900 loss 3.254 mel 0.593 dur 0.162 align 2.084
+step 4000 loss 2.630 mel 0.560 dur 0.165 align 1.477
+[val] step 4000 {"align": 1.7368, "bin": 1.8083, "dur": 0.1525, "pitch": 0.3355, "energy": 0.1065, "mel": 0.5621}
+step 4100 loss 3.470 mel 0.549 dur 0.185 align 2.177
+step 4200 loss 3.218 mel 0.542 dur 0.182 align 2.135
+step 4300 loss 3.401 mel 0.557 dur 0.174 align 2.243
+step 4400 loss 2.610 mel 0.563 dur 0.171 align 1.463
+step 4500 loss 3.221 mel 0.566 dur 0.158 align 2.106
+step 4600 loss 2.209 mel 0.571 dur 0.152 align 1.155
+step 4700 loss 3.256 mel 0.571 dur 0.169 align 2.111
+step 4800 loss 2.566 mel 0.550 dur 0.156 align 1.499
+step 4900 loss 2.651 mel 0.552 dur 0.147 align 1.606
+step 5000 loss 3.157 mel 0.564 dur 0.169 align 1.988
+step 5100 loss 2.776 mel 0.550 dur 0.152 align 1.637
+step 5200 loss 3.043 mel 0.572 dur 0.151 align 1.894
+step 5300 loss 3.234 mel 0.559 dur 0.131 align 2.128
+step 5400 loss 3.096 mel 0.561 dur 0.137 align 2.039
+step 5500 loss 2.376 mel 0.557 dur 0.168 align 1.212
+step 5600 loss 3.027 mel 0.566 dur 0.136 align 1.965
+step 5700 loss 3.021 mel 0.558 dur 0.149 align 1.882
+step 5800 loss 2.814 mel 0.536 dur 0.137 align 1.714
+step 5900 loss 2.564 mel 0.535 dur 0.138 align 1.500
+step 6000 loss 2.432 mel 0.539 dur 0.110 align 1.422
+[val] step 6000 {"align": 1.5745, "bin": 1.8489, "dur": 0.1322, "pitch": 0.3008, "energy": 0.0987, "mel": 0.5399}
+step 6100 loss 2.354 mel 0.539 dur 0.124 align 1.328
+step 6200 loss 2.674 mel 0.538 dur 0.134 align 1.485
+step 6300 loss 2.850 mel 0.541 dur 0.123 align 1.706
+step 6400 loss 2.678 mel 0.538 dur 0.123 align 1.485
+step 6500 loss 2.947 mel 0.526 dur 0.118 align 1.693
+step 6600 loss 3.236 mel 0.549 dur 0.120 align 1.876
+step 6700 loss 2.465 mel 0.536 dur 0.097 align 1.329
+step 6800 loss 2.346 mel 0.503 dur 0.099 align 1.161
+step 6900 loss 2.895 mel 0.522 dur 0.107 align 1.554
+step 7000 loss 3.342 mel 0.511 dur 0.127 align 1.961
+step 7100 loss 3.237 mel 0.544 dur 0.108 align 1.828
+step 7200 loss 2.292 mel 0.523 dur 0.099 align 1.137
+step 7300 loss 3.040 mel 0.528 dur 0.098 align 1.679
+step 7400 loss 3.096 mel 0.522 dur 0.097 align 1.675
+step 7500 loss 3.341 mel 0.507 dur 0.104 align 1.898
+step 7600 loss 2.418 mel 0.500 dur 0.078 align 1.168
+step 7700 loss 2.457 mel 0.518 dur 0.079 align 1.223
+step 7800 loss 2.940 mel 0.520 dur 0.094 align 1.533
+step 7900 loss 2.460 mel 0.502 dur 0.080 align 1.186
+step 8000 loss 3.206 mel 0.495 dur 0.100 align 1.735
+[val] step 8000 {"align": 1.4742, "bin": 0.4978, "dur": 0.0858, "pitch": 0.307, "energy": 0.0565, "mel": 0.5003}
+step 8100 loss 3.255 mel 0.517 dur 0.103 align 1.745
+step 8200 loss 3.367 mel 0.493 dur 0.097 align 1.794
+step 8300 loss 2.421 mel 0.504 dur 0.071 align 1.139
+step 8400 loss 3.296 mel 0.501 dur 0.097 align 1.783
+step 8500 loss 2.571 mel 0.556 dur 0.094 align 1.251
+step 8600 loss 2.898 mel 0.516 dur 0.098 align 1.435
+step 8700 loss 3.397 mel 0.494 dur 0.097 align 1.844
+step 8800 loss 3.014 mel 0.489 dur 0.094 align 1.585
+step 8900 loss 3.334 mel 0.478 dur 0.101 align 1.754
+step 9000 loss 2.660 mel 0.490 dur 0.091 align 1.358
+step 9100 loss 2.394 mel 0.491 dur 0.072 align 1.157
+step 9200 loss 3.192 mel 0.500 dur 0.100 align 1.748
+step 9300 loss 3.467 mel 0.512 dur 0.087 align 1.839
+step 9400 loss 2.868 mel 0.500 dur 0.084 align 1.517
+step 9500 loss 3.271 mel 0.491 dur 0.088 align 1.771
+step 9600 loss 2.587 mel 0.498 dur 0.086 align 1.272
+step 9700 loss 3.232 mel 0.470 dur 0.081 align 1.816
+step 9800 loss 2.510 mel 0.503 dur 0.092 align 1.240
+step 9900 loss 3.060 mel 0.488 dur 0.080 align 1.597
+step 10000 loss 2.189 mel 0.476 dur 0.068 align 1.054
+[val] step 10000 {"align": 1.3898, "bin": 0.4301, "dur": 0.0811, "pitch": 0.3162, "energy": 0.0501, "mel": 0.4804}
+step 10100 loss 2.338 mel 0.513 dur 0.080 align 1.131
+step 10200 loss 2.807 mel 0.506 dur 0.093 align 1.458
+step 10300 loss 3.054 mel 0.515 dur 0.093 align 1.581
+step 10400 loss 2.464 mel 0.506 dur 0.096 align 1.196
+step 10500 loss 3.026 mel 0.523 dur 0.094 align 1.567
+step 10600 loss 4.612 mel 0.874 dur 0.339 align 1.954
+step 10700 loss 3.839 mel 0.741 dur 0.188 align 1.666
+step 10800 loss 3.894 mel 0.811 dur 0.206 align 1.755
+step 10900 loss 3.588 mel 0.688 dur 0.136 align 1.755
+step 11000 loss 2.831 mel 0.647 dur 0.136 align 1.219
+step 11100 loss 3.078 mel 0.623 dur 0.128 align 1.385
+step 11200 loss 3.415 mel 0.770 dur 0.136 align 1.503
+step 11300 loss 3.433 mel 0.688 dur 0.182 align 1.600
+step 11400 loss 4.000 mel 0.807 dur 0.185 align 1.440
+step 11500 loss 3.086 mel 0.629 dur 0.129 align 1.332
+step 11600 loss 3.640 mel 0.597 dur 0.149 align 1.783
+step 11700 loss 5.553 mel 0.839 dur 0.297 align 2.430
+step 11800 loss 5.537 mel 0.903 dur 0.227 align 2.032
+step 11900 loss 4.292 mel 0.774 dur 0.159 align 1.570
+step 12000 loss 3.497 mel 0.675 dur 0.190 align 1.482
+[val] step 12000 {"align": 1.4513, "bin": 0.4473, "dur": 0.1594, "pitch": 0.5522, "energy": 0.0973, "mel": 0.6217}
+step 12100 loss 3.019 mel 0.771 dur 0.173 align 1.187
+step 12200 loss 4.203 mel 0.825 dur 0.217 align 1.899
+step 12300 loss 6.642 mel 1.484 dur 0.318 align 2.726
+step 12400 loss 3.498 mel 0.831 dur 0.196 align 1.248
+step 12500 loss 3.617 mel 0.821 dur 0.202 align 1.443
+step 12600 loss 4.326 mel 0.971 dur 0.258 align 1.649
+step 12700 loss 3.296 mel 0.759 dur 0.251 align 1.271
+step 12800 loss 3.857 mel 0.739 dur 0.208 align 1.766
+step 12900 loss 4.063 mel 0.836 dur 0.209 align 1.772
+step 13000 loss 3.505 mel 0.810 dur 0.193 align 1.322
+step 13100 loss 3.051 mel 0.706 dur 0.191 align 1.209
+step 13200 loss 3.493 mel 0.790 dur 0.190 align 1.353
+step 13300 loss 4.088 mel 0.816 dur 0.219 align 1.611
+step 13400 loss 3.744 mel 0.762 dur 0.236 align 1.426
+step 13500 loss 4.142 mel 0.810 dur 0.213 align 1.665
+step 13600 loss 3.917 mel 0.776 dur 0.217 align 1.576
+step 13700 loss 4.426 mel 0.809 dur 0.237 align 1.894
+step 13800 loss 4.080 mel 0.808 dur 0.215 align 1.567
+step 13900 loss 4.199 mel 0.848 dur 0.203 align 1.678
+step 14000 loss 4.062 mel 0.789 dur 0.210 align 1.660
+[val] step 14000 {"align": 1.3721, "bin": 0.3985, "dur": 0.2047, "pitch": 0.8382, "energy": 0.2557, "mel": 0.7583}
+step 14100 loss 3.251 mel 0.728 dur 0.190 align 1.093
+step 14200 loss 4.201 mel 0.786 dur 0.220 align 1.729
+step 14300 loss 3.924 mel 0.790 dur 0.221 align 1.534
+step 14400 loss 3.553 mel 0.775 dur 0.211 align 1.266
+step 14500 loss 3.511 mel 0.764 dur 0.225 align 1.241
+step 14600 loss 5.717 mel 0.958 dur 0.271 align 2.568
+step 14700 loss 7.893 mel 1.320 dur 0.476 align 3.544
+step 14800 loss 4.207 mel 0.927 dur 0.217 align 1.631
+step 14900 loss 9.877 mel 1.131 dur 0.841 align 4.991
+step 15000 loss 5.150 mel 1.628 dur 0.249 align 1.772
+step 15100 loss 3.864 mel 1.104 dur 0.228 align 1.225
+step 15200 loss 4.937 mel 1.037 dur 0.255 align 2.056
+step 15300 loss 3.867 mel 0.908 dur 0.226 align 1.375
+step 15400 loss 3.762 mel 0.938 dur 0.226 align 1.270
+step 15500 loss 5.492 mel 1.505 dur 0.309 align 2.023
+step 15600 loss 8.249 mel 1.427 dur 0.828 align 3.704
+step 15700 loss 7.995 mel 1.105 dur 0.553 align 3.885
+step 15800 loss 5.064 mel 1.097 dur 0.276 align 2.025
+step 15900 loss 4.621 mel 0.937 dur 0.242 align 1.933
+step 16000 loss 5.113 mel 1.003 dur 0.263 align 2.218
+[val] step 16000 {"align": 1.6964, "bin": 0.5696, "dur": 0.2589, "pitch": 0.8365, "energy": 0.2681, "mel": 0.9847}
+step 16100 loss 4.245 mel 0.914 dur 0.238 align 1.623
+step 16200 loss 4.530 mel 0.992 dur 0.254 align 1.790
+step 16300 loss 4.086 mel 1.187 dur 0.233 align 1.329
+step 16400 loss 19.727 mel 2.375 dur 1.734 align 11.333
+step 16500 loss 8.832 mel 1.579 dur 0.814 align 3.657
+step 16600 loss 5.275 mel 1.799 dur 0.311 align 1.526
+step 16700 loss 5.642 mel 1.814 dur 0.255 align 1.975
+step 16800 loss 4.430 mel 1.459 dur 0.230 align 1.304
+step 16900 loss 5.138 mel 1.091 dur 0.223 align 2.180
+step 17000 loss 4.296 mel 1.105 dur 0.229 align 1.515
+step 17100 loss 3.761 mel 1.060 dur 0.204 align 1.214
+step 17200 loss 4.445 mel 1.055 dur 0.242 align 1.628

@@ -1,0 +1,41 @@
+{
+ "rule": "smallest model with validation CER <= best + 1.0 percentage point",
+ "candidates": [
+  {
+   "exp": "E01_nawa_4m",
+   "val_cer": 0.03643867519771444,
+   "val_cer_ci95": [
+    0.0313123889870104,
+    0.04180855656439982
+   ],
+   "val_utmos": 2.2131954604387283,
+   "params": 3997207
+  },
+  {
+   "exp": "E02_nawa_8m",
+   "val_cer": 0.028689510830223943,
+   "val_cer_ci95": [
+    0.024137848598725094,
+    0.033753048709480954
+   ],
+   "val_utmos": 2.3637629622220993,
+   "params": 7972759
+  },
+  {
+   "exp": "E03_nawa_12m",
+   "val_cer": 0.02780651910972365,
+   "val_cer_ci95": [
+    0.02288401988860121,
+    0.03282337778772306
+   ],
+   "val_utmos": 2.3865008020401,
+   "params": 12112471
+  }
+ ],
+ "best_val_cer": 0.02780651910972365,
+ "selected": "E01_nawa_4m",
+ "macros": {
+  "SelectedName": "Nawa-4M",
+  "SelectedParams": "4.00M"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "seed": 1234,
+ "data": {
+  "dir": "data_cache",
+  "tokenizer": "grapheme"
+ },
+ "model": {
+  "n_speakers": 2,
+  "d_model": 256,
+  "n_heads": 2,
+  "ffn_dim": 1024,
+  "ffn_kernel": 3,
+  "enc_layers": 3,
+  "dec_layers": 4,
+  "dropout": 0.1,
+  "predictor_dim": 192,
+  "predictor_kernel": 3,
+  "n_mels": 80,
+  "use_speaker": true,
+  "use_variance": true
+ },
+ "vocoder": {
+  "n_mels": 80,
+  "dim": 192,
+  "intermediate": 576,
+  "layers": 8,
+  "kernel": 7,
+  "n_fft": 1024,
+  "hop": 256
+ },
+ "train_acoustic": {
+  "steps": 30000,
+  "lr": 0.0005,
+  "warmup": 2000,
+  "max_frames": 16000,
+  "max_batch": 48,
+  "grad_clip": 1.0,
+  "bin_start": 6000,
+  "bin_ramp": 2000,
+  "workers": 4,
+  "log_every": 100,
+  "eval_every": 2000,
+  "n_val": 64,
+  "max_train_utts": 0
+ },
+ "train_vocoder": {
+  "segment": 16384,
+  "batch_size": 16,
+  "workers": 4,
+  "log_every": 100,
+  "eval_every": 5000,
+  "keep_every": 20000,
+  "n_val": 8,
+  "spectral": {
+   "steps": 40000,
+   "lr": 0.0002,
+   "lr_decay": 0.999
+  },
+  "gan": {
+   "batch_size": 8,
+   "segment": 8192,
+   "bf16_critics": true,
+   "steps": 30000,
+   "lr": 0.0002,
+   "lr_decay": 0.999,
+   "w_mel": 15.0,
+   "w_stft": 2.0,
+   "w_fm": 2.0
+  }
+ }
+}

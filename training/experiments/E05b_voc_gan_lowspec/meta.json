@@ -1,0 +1,17 @@
+{
+ "exp": "E05b_voc_gan_lowspec",
+ "stage": "gan",
+ "init": "experiments/E05_voc_gan/last.pt",
+ "seed": 1234,
+ "git_commit": "c1e85b9",
+ "manifest_version": "dce38069d8f2",
+ "generator_params": 2099010,
+ "critic_params": 3006512,
+ "device": "NVIDIA GeForce RTX 4060",
+ "torch": "2.13.0+cu130",
+ "overrides": [
+  "train_vocoder.gan.w_mel=5.0",
+  "train_vocoder.gan.w_stft=1.0",
+  "train_vocoder.gan.steps=20000"
+ ]
+}

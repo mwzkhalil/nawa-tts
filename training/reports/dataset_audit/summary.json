@@ -1,0 +1,160 @@
+{
+ "dataset": "mahwizzzz/sig",
+ "fields": {
+  "id": "string",
+  "text": "string",
+  "audio": "audio (WAV bytes)",
+  "gender": "string",
+  "sample_rate": "int32"
+ },
+ "splits_in_source": {
+  "female": 33061,
+  "male": 33061
+ },
+ "total_utterances": 66122,
+ "total_hours": 115.22,
+ "parallel_text": {
+  "ids_in_both_voices": 33061,
+  "identical_text_across_voices": true
+ },
+ "corrupt_or_unreadable": 0,
+ "duplicate_audio_md5": 0,
+ "duplicate_raw_sentences": 0,
+ "duplicate_normalized_sentences": 178,
+ "text": {
+  "raw_unique_characters": 253,
+  "normalized_unique_characters": 53,
+  "normalized_word_types": 16730,
+  "normalized_word_tokens": 675780,
+  "chars_per_sentence_median": 62.0,
+  "words_per_sentence_median": 19.0,
+  "diacritic_marks": 9637,
+  "latin_letters": 6013,
+  "digits": 738,
+  "sentences_with_latin": 493,
+  "sentences_with_digits": 201
+ },
+ "per_speaker": {
+  "female": {
+   "utterances": 33061,
+   "hours": 63.478,
+   "duration_s": {
+    "min": 1.0,
+    "p05": 1.89,
+    "median": 6.44,
+    "p95": 13.64,
+    "max": 15.0,
+    "mean": 6.912
+   },
+   "sample_rates": {
+    "22050": 33061
+   },
+   "audio_subtypes": {
+    "PCM_16": 33061
+   },
+   "channels": {
+    "1": 33061
+   },
+   "f0_median_hz": 229.3,
+   "f0_p05_p95_hz": [
+    189.5,
+    292.6
+   ],
+   "voiced_fraction": 0.613,
+   "rms_dbfs_median": -15.88,
+   "peak_ge_0.999": 21559,
+   "clip_fraction_max": 0.00044833770175196577,
+   "leading_silence_s_median": 0.197,
+   "trailing_silence_s_median": 0.116,
+   "speech_ratio_mean": 0.875,
+   "silent_or_mostly_silent": 0,
+   "chars_per_second_median": 9.55
+  },
+  "male": {
+   "utterances": 33061,
+   "hours": 51.742,
+   "duration_s": {
+    "min": 1.0,
+    "p05": 1.72,
+    "median": 5.22,
+    "p95": 11.05,
+    "max": 12.81,
+    "mean": 5.634
+   },
+   "sample_rates": {
+    "22050": 33061
+   },
+   "audio_subtypes": {
+    "PCM_16": 33061
+   },
+   "channels": {
+    "1": 33061
+   },
+   "f0_median_hz": 154.4,
+   "f0_p05_p95_hz": [
+    95.7,
+    214.7
+   ],
+   "voiced_fraction": 0.677,
+   "rms_dbfs_median": -15.89,
+   "peak_ge_0.999": 24553,
+   "clip_fraction_max": 0.0007305810186780619,
+   "leading_silence_s_median": 0.186,
+   "trailing_silence_s_median": 0.163,
+   "speech_ratio_mean": 0.862,
+   "silent_or_mostly_silent": 0,
+   "chars_per_second_median": 11.78
+  }
+ },
+ "speaker_consistency_ecapa": {
+  "n_per_speaker": 150,
+  "female_within": {
+   "mean": 0.7668535113334656,
+   "std": 0.08883228898048401,
+   "p05": 0.579875111579895,
+   "min": 0.2998950779438019
+  },
+  "male_within": {
+   "mean": 0.6600273847579956,
+   "std": 0.13751192390918732,
+   "p05": 0.4201927185058594,
+   "min": 0.149377703666687
+  },
+  "cross": {
+   "mean": 0.23060984909534454,
+   "std": 0.056540582329034805,
+   "p05": 0.13061684370040894,
+   "min": -0.027218995615839958
+  }
+ },
+ "filtering": {
+  "total": 66122,
+  "kept": 64749,
+  "excluded": {
+   "latin_script": 639,
+   "digits": 314,
+   "empty_text": 286,
+   "possibly_truncated": 69,
+   "rate_too_slow": 63,
+   "rate_too_fast": 2
+  },
+  "by_split_gender": {
+   "test/female": 346,
+   "test/male": 346,
+   "train/female": 31653,
+   "train/male": 31720,
+   "val/female": 342,
+   "val/male": 342
+  },
+  "hours_by_split_gender": {
+   "test/female": 0.658,
+   "test/male": 0.538,
+   "train/female": 61.109,
+   "train/male": 50.037,
+   "val/female": 0.657,
+   "val/male": 0.534
+  }
+ },
+ "leakage_texts_in_multiple_splits": 0,
+ "manifest_version": "dce38069d8f2"
+}

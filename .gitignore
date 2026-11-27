@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+# training artefacts (large or regenerated)
+training/data_cache/
+training/logs/
+training/exports/
+training/checkpoints/
+training/listening_test/
+training/evaluation/samples/
+training/evaluation/**/audio/
+training/experiments/*/*.pt
+training/experiments/_diverged/**/*.pt
+training/GIT_COMMIT
+*.pt
+*.onnx
+*.wav

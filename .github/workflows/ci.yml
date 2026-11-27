@@ -1,0 +1,19 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install (CPU torch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -e . numpy librosa pandas pyarrow scipy numba pyyaml onnx pytest ruff
+      - name: Lint
+        run: ruff check nawa training --select E,F,I --ignore E501
+      - name: Unit tests
+        run: pytest -q
+      - name: Command line (no model download)
+        run: python -m nawa --help

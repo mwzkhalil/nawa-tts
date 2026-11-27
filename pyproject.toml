@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nawa"
+version = "1.0.0"
+description = "Nawa: a compact dual-voice (female/male) Urdu text-to-speech model"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Mahwiz Khalil" }]
+dependencies = ["numpy>=1.24", "onnxruntime>=1.17", "soundfile>=0.12", "huggingface_hub>=0.20"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.3"]
+train = ["torch>=2.3", "librosa>=0.10", "pandas>=2.0", "pyarrow>=14", "scipy>=1.10", "numba>=0.58",
+         "praat-parselmouth>=0.4", "pyyaml>=6", "onnx>=1.15", "transformers>=4.40", "speechbrain>=1.0",
+         "jiwer>=3.0", "matplotlib>=3.7", "pytest>=7"]
+demo = ["gradio>=4.0"]
+
+[project.urls]
+Homepage = "https://github.com/mwzkhalil/nawa-tts"
+Model = "https://huggingface.co/mahwizzzz/Nawa-TTS"
+
+[tool.setuptools.packages.find]
+include = ["nawa", "nawa.*"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "training"]
+testpaths = ["training/tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

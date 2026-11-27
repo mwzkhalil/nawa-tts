@@ -1,0 +1,3 @@
+# Ablation: Nawa-8M without speaker embeddings (both voices pooled, no conditioning).
+base: ../nawa_8m.yaml
+model: {use_speaker: false}

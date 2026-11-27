@@ -1,0 +1,3 @@
+# Nawa-8M: 5.87M acoustic + 2.10M vocoder = 7.97M inference parameters (measured).
+base: base.yaml
+model: {d_model: 192, n_heads: 2, ffn_dim: 768, enc_layers: 3, dec_layers: 4, predictor_dim: 192}

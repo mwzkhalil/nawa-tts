@@ -1,0 +1,28 @@
+{
+ "exp": "E03_nawa_12m",
+ "config_path": "configs/nawa_12m.yaml",
+ "overrides": [
+  "train_acoustic.steps=30000"
+ ],
+ "seed": 1234,
+ "git_commit": "c1e85b9",
+ "dataset": "mahwizzzz/sig",
+ "manifest_version": "dce38069d8f2",
+ "n_train_utts": 63373,
+ "inference_params": 10013461,
+ "param_groups": {
+  "embed": 13824,
+  "speaker": 512,
+  "encoder": 3942145,
+  "duration": 259393,
+  "pitch": 259393,
+  "energy": 259393,
+  "pitch_embed": 1024,
+  "energy_embed": 1024,
+  "decoder": 5256193,
+  "proj": 20560,
+  "aligner": 492688
+ },
+ "device": "NVIDIA GeForce RTX 4060",
+ "torch": "2.13.0+cu130"
+}

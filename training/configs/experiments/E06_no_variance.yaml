@@ -1,0 +1,3 @@
+# Ablation: Nawa-8M without explicit pitch and energy conditioning.
+base: ../nawa_8m.yaml
+model: {use_variance: false}

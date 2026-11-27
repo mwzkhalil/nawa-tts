@@ -1,0 +1,28 @@
+{
+ "exp": "E01_nawa_4m",
+ "config_path": "configs/nawa_4m.yaml",
+ "overrides": [
+  "train_acoustic.steps=30000"
+ ],
+ "seed": 1234,
+ "git_commit": "c1e85b9",
+ "dataset": "mahwizzzz/sig",
+ "manifest_version": "dce38069d8f2",
+ "n_train_utts": 63373,
+ "inference_params": 1898197,
+ "param_groups": {
+  "embed": 6912,
+  "speaker": 256,
+  "encoder": 791041,
+  "duration": 99201,
+  "pitch": 99201,
+  "energy": 99201,
+  "pitch_embed": 512,
+  "energy_embed": 512,
+  "decoder": 791041,
+  "proj": 10320,
+  "aligner": 177040
+ },
+ "device": "NVIDIA RTX 4000 Ada Generation",
+ "torch": "2.11.0+cu130"
+}

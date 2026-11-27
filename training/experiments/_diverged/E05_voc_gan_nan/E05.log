@@ -1,0 +1,35 @@
+Fetching 38 files:   0%|          | 0/38 [00:00<?, ?it/s]Fetching 38 files: 100%|██████████| 38/38 [00:00<00:00, 6350.20it/s]
+initialised generator from experiments/E04_voc_spectral/last.pt
+{"exp": "E05_voc_gan", "stage": "gan", "init": "experiments/E04_voc_spectral/last.pt", "seed": 1234, "git_commit": "411dab5", "manifest_version": "dce38069d8f2", "generator_params": 2099010, "critic_params": 3006512, "device": "NVIDIA GeForce RTX 4060", "torch": "2.13.0+cu130", "overrides": []}
+/home/mahwiz/ai-workspace/mahwiz/nawa-tts/src/nawa/training/train_vocoder.py:124: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  logs = {"mel": float(l_mel), "stft": float(l_stft)}
+step 100 mel nan stft nan adv nan fm nan d nan
+step 200 mel nan stft nan adv nan fm nan d nan
+step 300 mel nan stft nan adv nan fm nan d nan
+step 400 mel nan stft nan adv nan fm nan d nan
+step 500 mel nan stft nan adv nan fm nan d nan
+step 600 mel nan stft nan adv nan fm nan d nan
+step 700 mel nan stft nan adv nan fm nan d nan
+step 800 mel nan stft nan adv nan fm nan d nan
+step 900 mel nan stft nan adv nan fm nan d nan
+step 1000 mel nan stft nan adv nan fm nan d nan
+step 1100 mel nan stft nan adv nan fm nan d nan
+step 1200 mel nan stft nan adv nan fm nan d nan
+step 1300 mel nan stft nan adv nan fm nan d nan
+step 1400 mel nan stft nan adv nan fm nan d nan
+step 1500 mel nan stft nan adv nan fm nan d nan
+step 1600 mel nan stft nan adv nan fm nan d nan
+step 1700 mel nan stft nan adv nan fm nan d nan
+step 1800 mel nan stft nan adv nan fm nan d nan
+step 1900 mel nan stft nan adv nan fm nan d nan
+step 2000 mel nan stft nan adv nan fm nan d nan
+step 2100 mel nan stft nan adv nan fm nan d nan
+step 2200 mel nan stft nan adv nan fm nan d nan
+step 2300 mel nan stft nan adv nan fm nan d nan
+step 2400 mel nan stft nan adv nan fm nan d nan
+step 2500 mel nan stft nan adv nan fm nan d nan
+step 2600 mel nan stft nan adv nan fm nan d nan
+step 2700 mel nan stft nan adv nan fm nan d nan
+step 2800 mel nan stft nan adv nan fm nan d nan
+step 2900 mel nan stft nan adv nan fm nan d nan
