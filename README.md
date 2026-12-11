@@ -14,7 +14,7 @@ Nawa is a compact, offline Urdu TTS model with male and female voices. Distilled
 
 ## Benchmarks
 
-![Nawa benchmark charts: character error rate across model sizes and CPU speed across ONNX formats](assets/nawa_cer.png)
+![Nawa benchmark charts: character error rate across model sizes and CPU speed across ONNX formats](assests/nawa_cer.png)
 
 | Model | Params | CER ↓ | WER ↓ | Speaker similarity ↑ | UTMOS ↑ |
 | --- | ---: | ---: | ---: | ---: | ---: |
