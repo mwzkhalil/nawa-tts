@@ -12,7 +12,7 @@ def main() -> None:
     ap.add_argument("text", help="Urdu text to speak")
     ap.add_argument("-o", "--output", default="nawa.wav", help="output WAV path (22.05 kHz)")
     ap.add_argument("--speaker", choices=["female", "male"], default="female")
-    ap.add_argument("--model", choices=sorted(MODELS), default="int8", help="ONNX precision")
+    ap.add_argument("--model", choices=sorted(MODELS), default="fp16", help="ONNX precision")
     ap.add_argument("--pace", type=float, default=1.0, help="speaking rate; >1 is faster")
     ap.add_argument("--path", default=DEFAULT_REPO, help="Hugging Face repo id or local release folder")
     ap.add_argument("--threads", type=int, default=1)

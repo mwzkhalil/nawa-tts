@@ -51,7 +51,7 @@ def _resolve(path_or_repo: str, files: list[str]) -> Path:
 class NawaTTS:
     """Low-level synthesiser bound to a release folder."""
 
-    def __init__(self, root: str | Path, backend: str = "onnx", onnx_file: str = MODELS["int8"],
+    def __init__(self, root: str | Path, backend: str = "onnx", onnx_file: str = MODELS["fp16"],
                  threads: int = 1) -> None:
         self.root = Path(root)
         self.tokenizer = UrduTokenizer.load(self.root / "tokenizer.json")
@@ -82,7 +82,7 @@ class NawaTTS:
 
     @classmethod
     def from_pretrained(cls, path_or_repo: str = DEFAULT_REPO, backend: str = "onnx",
-                        onnx_file: str = MODELS["int8"], threads: int = 1) -> NawaTTS:
+                        onnx_file: str = MODELS["fp16"], threads: int = 1) -> NawaTTS:
         files = [onnx_file] if backend == "onnx" else ["acoustic.pt", "vocoder.pt"]
         return cls(_resolve(path_or_repo, files), backend=backend, onnx_file=onnx_file, threads=threads)
 
@@ -120,16 +120,27 @@ class NawaTTS:
 class Nawa(NawaTTS):
     """Callable synthesiser: ``Nawa()(text, speaker="female") -> np.ndarray`` at 22.05 kHz.
 
-    ``model`` is ``"int8"`` (8.6 MB, default), ``"fp16"`` or ``"fp32"``; ``path`` is a Hugging Face repo id or a
+    ``model`` is ``"fp16"`` (12.4 MB, default), ``"int8"`` (8.6 MB) or ``"fp32"``; ``path`` is a Hugging Face repo id or a
     local release folder; ``backend="torch"`` uses the PyTorch checkpoints instead of ONNX.
     """
 
-    def __init__(self, path: str = DEFAULT_REPO, model: str = "int8", threads: int = 1,
+    def __init__(self, path: str = DEFAULT_REPO, model: str = "fp16", threads: int = 1,
                  backend: str = "onnx") -> None:
         if model not in MODELS:
             raise ValueError(f"model must be one of {sorted(MODELS)}")
         files = [MODELS[model]] if backend == "onnx" else ["acoustic.pt", "vocoder.pt"]
-        super().__init__(_resolve(path, files), backend=backend, onnx_file=MODELS[model], threads=threads)
+        try:
+            super().__init__(_resolve(path, files), backend=backend, onnx_file=MODELS[model], threads=threads)
+        except Exception as e:
+            if backend != "onnx" or model == "fp16" or "NOT_IMPLEMENTED" not in str(e):
+                raise
+            import warnings
+            import onnxruntime as ort
+            warnings.warn(f"{MODELS[model]} needs a newer onnxruntime (installed: {ort.__version__}); "
+                          "falling back to fp16. Upgrade with: pip install -U onnxruntime",
+                          RuntimeWarning, stacklevel=2)
+            super().__init__(_resolve(path, [MODELS["fp16"]]), backend=backend,
+                             onnx_file=MODELS["fp16"], threads=threads)
 
     def __call__(self, text: str, speaker: str = "female", pace: float = 1.0) -> np.ndarray:
         return self.synthesize(text, speaker=speaker, pace=pace).audio

@@ -29,7 +29,7 @@ From Python:
 from nawa import Nawa, SAMPLE_RATE
 import soundfile as sf
 
-tts = Nawa()   # downloads the 8.6 MB model from the Hugging Face Hub the first time
+tts = Nawa()   # downloads the 12.4 MB model from the Hugging Face Hub the first time
 sf.write("hello.wav", tts("پاکستان ایک خوبصورت ملک ہے۔"), SAMPLE_RATE)                     # female
 sf.write("hello_male.wav", tts("پاکستان ایک خوبصورت ملک ہے۔", speaker="male"), SAMPLE_RATE)
 ```

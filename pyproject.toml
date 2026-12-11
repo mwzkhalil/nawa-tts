@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nawa"
-version = "1.0.0"
+version = "1.0.1"
 description = "Nawa: a compact dual-voice (female/male) Urdu text-to-speech model"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [{ name = "Mahwiz Khalil" }]
-dependencies = ["numpy>=1.24", "onnxruntime>=1.17", "soundfile>=0.12", "huggingface_hub>=0.20"]
+dependencies = ["numpy>=1.24", "onnxruntime>=1.28", "soundfile>=0.12", "huggingface_hub>=0.20"]
 
 [project.optional-dependencies]
 torch = ["torch>=2.3"]
