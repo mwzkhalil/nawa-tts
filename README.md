@@ -1,4 +1,4 @@
-# Nawa · نوا
+# Nawa
 
 **Urdu text-to-speech, distilled to 4 million parameters.**
 
@@ -74,7 +74,6 @@ flowchart LR
 
 **Research contribution.** Nawa explores waveform-only distillation for low-resource Urdu synthesis: the student receives no teacher alignments or internal features. A training-only monotonic aligner learns durations directly from synthetic waveforms; a shared grapheme-based acoustic model and a Vocos-style vocoder support both voices without a separate pronunciation lexicon or GPU at inference.
 
-The training recipe builds on [Paradee](https://github.com/sahilmahendrakar/paradee), FastPitch and Vocos. Configurations, ablations, evaluation scripts and CPU benchmarks are available in [training/](training/).
 
 ## Limitations
 
