@@ -135,6 +135,7 @@ class Nawa(NawaTTS):
             if backend != "onnx" or model == "fp16" or "NOT_IMPLEMENTED" not in str(e):
                 raise
             import warnings
+
             import onnxruntime as ort
             warnings.warn(f"{MODELS[model]} needs a newer onnxruntime (installed: {ort.__version__}); "
                           "falling back to fp16. Upgrade with: pip install -U onnxruntime",
